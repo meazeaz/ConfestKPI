@@ -19,7 +19,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLSe6tMU_1FMsRCHbrjVxI21S4hBXJU91ch4PWrPjkG7WETB0Wg/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1DnIFJ72am031lHpCgSLgmFop4_kr4412/view", // Ganti link ini
+      "https://drive.google.com/file/d/1_mkjhEfNVsWJCYbwSfssRNAxl7CkKCQS/view?usp=drivesdk", // Ganti link ini
   },
   {
     poster: postershortmovie,
@@ -27,7 +27,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLSdqoOr3c6kK9YxeVW3-hRRvzMlqJzMj4Yq7CdD2rkGte0S_FQ/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1z4QMIASkXTMifTfuvZS4wbi2TVLMLkBM/view", // Ganti link ini
+      "https://drive.google.com/file/d/1T2PwJeCwiErN_M_jJ4T6tB2TiS1uonq5/view?usp=drivesdk ", // Ganti link ini
   },
   {
     poster: posterdesign,
@@ -35,7 +35,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLSeROv-lL1m5b836M1SkW-DOb0ZsBbXvIFkeWp4DcIDLTMZA0w/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1Vwj3UrR7FshDjrNzomp8rlfIYi4Wxmhe/view", // Ganti link ini
+      "https://drive.google.com/file/d/1bc-xfa-e_fHkMovYa9ofsgpG_hI4wTKY/view?usp=drivesdk", // Ganti link ini
   },
   {
     poster: posterdebat,
@@ -43,7 +43,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLScGTEIHQj4R-hCa5Y99rK9hMSvye4PnZiQfPZVFyPxk9RiizQ/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1urYUyGgvS4hjN0_MXslewziz5bKr7yDw/view", // Ganti link ini
+      "https://drive.google.com/file/d/1TnEoWQZWAi4IXxKsRem7BuWmSKF-6wFz/view?usp=drivesdk", // Ganti link ini
   },
   {
     poster: posternewsanchor,
@@ -51,7 +51,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLSdGrIljFhk7WOjO28uy3DyNuyyN86csd4l_hlRzLhgE80XFJQ/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1YeoNze84krG4I5Z-aeHffOsj7pPE2FIs/view", // Ganti link ini
+      "https://drive.google.com/file/d/158qqgVZuFoc4twoLt8eKk0O6vrQd-Fst/view?usp=drivesdk", // Ganti link ini
   },
 ];
 

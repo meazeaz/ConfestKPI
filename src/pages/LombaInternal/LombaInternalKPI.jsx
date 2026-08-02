@@ -18,7 +18,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLSe_oq1Jd8zbNwgOb8RP7m0JcVsyylPio6ejoTInrKaTsRHjUA/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1jIfGU99i7mkk1hNSuBu9fRxvQYRQOJtS/view", // Ganti link ini
+      "https://drive.google.com/file/d/1y8qdPROZxSTnYrBkJ0_PB_iFYrC9oM1r/view?usp=drivesdk", // Ganti link ini
   },
   {
     poster: posterbadminton,
@@ -26,7 +26,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLSeeeywOioReMSIOzV4PmmjmUpQClC7FEp1f1ub___LmV1CcjQ/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1nHVwx58OrkFbBX7eB3H5oSG9iZukmCg1/view", // Ganti link ini
+      "https://drive.google.com/file/d/1Wc2_SW28wxOdiBo9D8Z7lns3jM1GxA3z/view?usp=drivesdk", // Ganti link ini
   },
   {
     poster: posterbasket,
@@ -34,7 +34,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLSf3UrkvSSPZzdAmLCvBRAypgEZ0EdJ94wVwzNGlON_vBA8TuA/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1Al3fbI0m_2AGdKUCG_Cbf6BlzB_7m7M-/view", // Ganti link ini
+      "https://drive.google.com/file/d/1ZWXN6bgnnZLyago-92bcYu1PXYswK8KJ/view?usp=drivesdk", // Ganti link ini
   },
   {
     poster: posterfashionshow,
@@ -42,7 +42,7 @@ const competitions = [
     registrationLink:
       "https://docs.google.com/forms/d/e/1FAIpQLScWs0Ueu-k532W13GGZbkUvofm-a69N1eVPhMYAGjMTt8j57Q/viewform", // Ganti link ini
     guidebookLink:
-      "https://drive.google.com/file/d/1WmiCmMtCjWdi0MSeKkzcX85h1KT4a-em/view", // Ganti link ini
+      "https://drive.google.com/file/d/1njnZYQcFvRj3qTWpmF6XG1iAOWs0-n0g/view?usp=drivesdk", // Ganti link ini
   },
 ];
 

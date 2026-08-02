@@ -6,7 +6,7 @@ import floor from "../../assets/competition/floor1.png"; // Sesuaikan path
 
 export default function Guidebook() {
   const guidebookDriveLink =
-    "https://drive.google.com/file/d/10zEI3af2Os6DfoJHo-OqLDFmxKFPcmLF/view?usp=drivesdk";
+    "https://drive.google.com/file/d/1OnqRjvetvlJUkQpSgjhs4YLcT4sDv4nR/view?usp=drivesdk";
 
   return (
     <section
@@ -16,7 +16,7 @@ export default function Guidebook() {
       <div className="flex flex-col items-center gap-y-8">
         {/* Tombol Guidebook */}
         <a
-          href="https://drive.google.com/file/d/1UXlJ3g07-Z5g9DXe2Y2mmC5o1C3VnAiL/view"
+          href="https://drive.google.com/file/d/1OnqRjvetvlJUkQpSgjhs4YLcT4sDv4nR/view?usp=drivesdk"
           target="_blank"
           rel="noopener noreferrer">
           {/* Lebar dan padding vertikal tombol diperbesar */}
